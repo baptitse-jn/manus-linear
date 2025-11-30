@@ -1,0 +1,17 @@
+{
+  "name": "manus-linear-agent",
+  "version": "1.0.0",
+  "description": "Agent qui connecte Linear à Manus AI pour les tâches marketing et communication",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Baptiste - MyWai",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
